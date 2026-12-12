@@ -1,17 +1,23 @@
-Trying to optimize the fun out of games
+### Trying to optimize the fun out of games
 
+Mostly chess engines, game-playing bots, and the occasional trading experiment.
 
-<!--
-**Sidhant-Roymoulik/Sidhant-Roymoulik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### Projects
 
-Here are some ideas to get you started:
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Lux**](https://github.com/Sidhant-Roymoulik/Lux) | UCI-compatible chess engine | C++ |
+| [Lux-Website](https://github.com/Sidhant-Roymoulik/Lux-Website) | Play against Lux in the browser | TypeScript |
+| [Light-Blue](https://github.com/Sidhant-Roymoulik/Light-Blue) | My first chess engine | Go |
+| [Chess-Engine-Tuner](https://github.com/Sidhant-Roymoulik/Chess-Engine-Tuner) | Engine tuner for CuteChess and SebLague's Chess Challenge | C# |
+| [Commander](https://github.com/Sidhant-Roymoulik/Commander) | Optimizing Battleship | Python / Jupyter |
+| [imc-prosperity-3](https://github.com/Sidhant-Roymoulik/imc-prosperity-3) | IMC Prosperity 3 trading competition | Python |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tools I reach for
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
