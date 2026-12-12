@@ -1,5 +1,7 @@
 Trying to optimize the fun out of games
 
+Currently working on [Rally](https://rally-app.fly.dev)
+
 
 <!--
 **Sidhant-Roymoulik/Sidhant-Roymoulik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
